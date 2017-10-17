@@ -8,16 +8,16 @@
 
 As of Sept 2013 you may access the package documentation including vignettes; in the R interpreter use the commands `?rClr` or `browseVignettes('rClr')` to access API documentation and package vignettes.
 
-- The first tutorial is the customary [[Hello World|HelloWorld]]
-- The second tutorial covers [[Handling simple data|HandlingSimpleData]].
-- The third tutorial [[Spatial-temporal model|SpatialTemporalModel]] is nearly complete. It is a big jump from the previous tutorials, but also the most telling example.
+- The first tutorial is the customary [[Hello World|Hello-World]]
+- The second tutorial covers [[Handling simple data|Handling-Simple-Data]].
+- The third tutorial [[Spatial-temporal model|Spatial-Temporal-Model]] is nearly complete. It is a big jump from the previous tutorials, but also the most telling example.
 
 # Technical documentation
 
-- [[Technical reference|TechnicalReference]]
-- [[Tech notes|TechNotes]]
-- [[Notes on CRAN|NotesOnCran]]
-- [[Release checklist|ReleaseChecklist]]
+- [[Technical reference|Technical-Reference]]
+- [[Tech notes|Technical-Notes]]
+- [[Notes on CRAN|Notes-on-CRAN]]
+- [[Release checklist|Release-Checklist]]
 
 ## Planning
 
