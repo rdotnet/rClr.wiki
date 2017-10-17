@@ -17,7 +17,7 @@ Keywords: interfacing R and .NET; R and Mono; R to .NET; CLR hosting; embedding 
 - RTools (if Windows)
 - R 3.0.x
 - Building with the Microsoft toolchain: MS .NET SDK, 4.0 or above, with C++ and C# compilers, msbuild. Visual Studio 2012 (Desktop Express Edition or developer and above) provides the toolchain.
-- Building with the Mono toolchain: Mono 3.0.6 or above
+- Building with the Mono toolchain: Mono 3.0.6 to 3.12.1
 
 ## Installation Instructions
 
