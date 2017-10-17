@@ -4,6 +4,21 @@ Accessing the Common Language Runtime (.NET or Mono) from the R statistical soft
 
 Keywords: interfacing R and .NET; R and Mono; R to .NET; CLR hosting; embedding Mono
 
+## System Requirements
+
+### For Use
+
+- R 3.0 or above. May work with earlier version
+- .NET 4.0 or above
+- MS Visual C++ 2012 runtime
+
+### For Development
+
+- RTools (if Windows)
+- R 3.0.x
+- Building with the Microsoft toolchain: MS .NET SDK, 4.0 or above, with C++ and C# compilers, msbuild. Visual Studio 2012 (Desktop Express Edition or developer and above) provides the toolchain.
+- Building with the Mono toolchain: Mono 3.0.6 or above
+
 ## Installation Instructions
 
 Please follow the [Installing R packages](https://r2clr.codeplex.com/wikipage?title=Installing%20R%20packages&referringTitle=Home) in the [Documentation](https://r2clr.codeplex.com/documentation?referringTitle=Home). A [Quick start](https://r2clr.codeplex.com/wikipage?title=Quick%20start&referringTitle=Home) page documents the first steps to get the library loaded in R.
