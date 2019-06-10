@@ -8,9 +8,10 @@ Keywords: interfacing R and .NET; R and Mono; R to .NET; CLR hosting; embedding 
 
 ### For Use
 
-- R 3.0 or above. May work with earlier version
-- .NET 4.0 or above
-- MS Visual C++ 2012 runtime
+- As of May 2019, R 3.4 or above. Probably work with earlier 3.x versions
+- As of May 2019, on Windows Clr requires the .NET Framework (4.6.1+, 4.7.2+ recommended). Groundwork towards running on .NET Core started but it is unclear how to embed the .NET Core runtime into R.
+- As of September 2015 using Mono on Windows is not maintained.
+- MS Visual C++ 2019 runtime
 
 ### For Development
 
@@ -21,13 +22,13 @@ Keywords: interfacing R and .NET; R and Mono; R to .NET; CLR hosting; embedding 
 
 ## Installation Instructions
 
-Please follow the [Installing R packages](https://r2clr.codeplex.com/wikipage?title=Installing%20R%20packages&referringTitle=Home) in the [Documentation](https://r2clr.codeplex.com/documentation?referringTitle=Home). A [Quick start](https://r2clr.codeplex.com/wikipage?title=Quick%20start&referringTitle=Home) page documents the first steps to get the library loaded in R.
+Please follow the [Installing R packages](https://github.com/rdotnet/rClr/wiki/Installing-R-Packages) in the [Documentation](https://github.com/rdotnet/rClr/wiki/Documentation). A [Quick start](https://github.com/rdotnet/rClr/wiki/Quick-Start) page documents the first steps to get the library loaded in R.
 
 ## News
 
-### 2014-12-18: Release 0.7-2
+### 2019-06
 
-…is available from https://rclr.codeplex.com.
+Latest releases will be located under [releases on the github project](https://github.com/rdotnet/rClr/releases)
 
 ### 2013-09-21: Release 0.5-2 (beta 5)
 
