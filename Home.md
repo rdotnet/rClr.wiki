@@ -1,3 +1,5 @@
+NOTE: these wiki pages were migrated from a defunct codeplex site and may not be fully up to date yet. 
+
 ## Project Description
 
 Accessing the Common Language Runtime (.NET or Mono) from the R statistical software, in-process.
@@ -19,7 +21,7 @@ Keywords: interfacing R and .NET; R and Mono; R to .NET; CLR hosting; embedding 
 - R 3.0.x
 - Building with the Microsoft toolchain: MS .NET SDK, 4.0 or above, with C++ and C# compilers, msbuild. Visual Studio 2012 (Desktop Express Edition or developer and above) provides the toolchain.
 - Building with the Mono toolchain: Mono 3.0.6 to 3.12.1
-
+notes
 ## Installation Instructions
 
 Please follow the [Installing R packages](https://github.com/rdotnet/rClr/wiki/Installing-R-Packages) in the [Documentation](https://github.com/rdotnet/rClr/wiki/Documentation). A [Quick start](https://github.com/rdotnet/rClr/wiki/Quick-Start) page documents the first steps to get the library loaded in R.
@@ -41,7 +43,7 @@ Latest releases will be located under [releases on the github project](https://g
 
 The [R Project for Statistical Computing](http://www.r-project.org/) has seen an outstanding adoption in many scientific fields and is a tool of choice for many. Some things are still better done in other languages (C, Fortran, Java, .NET, etc.).
 There are ways to link R in-process with most languages, however the interoperability with .NET is lagging. 
-[R.NET](https://rdotnet.codeplex.com/) offers one way to access R from a Common Language Runtime implementation (CLR).
+[R.NET](https://www.github.com/rdotnet/rdotnet) offers one way to access R from a Common Language Runtime implementation (CLR).
 The project rClr offers the access to a CLR from R in a manner natural to R users. 
 
 To give a feel for the capabilities, below is an extract from the tutorials. A hydrology model written in C# and its time series outputs are visualized in R.
